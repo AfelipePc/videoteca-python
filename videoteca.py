@@ -29,3 +29,5 @@ resultado = contar_titulos(videos, umbral, anio_limite)
 
 # Salida
 print("Cantidad de títulos que cumplen los criterios:", resultado)
+
+input("\nPresione Enter para cerrar el programa...")
