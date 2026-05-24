@@ -1,3 +1,10 @@
+============================================
+# Andres Felipe Parra Castelblanco
+# Grupo: 213022_393
+# Programa: Ingenieria de Sistemas 
+# Código fuente: Autoría propia
+# ============================================
+
 # Matriz: [Título, Año de Lanzamiento, Calificación, Género]
 
 videos = [
